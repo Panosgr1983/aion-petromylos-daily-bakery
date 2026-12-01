@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://panosgr1983.github.io/aion-petromylos-daily-bakery/sitemap.xml
